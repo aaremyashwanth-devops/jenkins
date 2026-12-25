@@ -1,5 +1,9 @@
 pipeline{
-    agent any
+    agent {
+        node{
+            label 'jenkins-agent'
+        }
+    }
     stages{
         stage('Build'){
             steps{
@@ -10,7 +14,7 @@ pipeline{
             steps{
                 script{
 
-                echo "testing"
+                echo "test"
                 }
             }
         }
