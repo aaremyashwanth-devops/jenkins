@@ -1,6 +1,5 @@
 pipeline{
-    agent {
-        node{
+    agent { node{
             label 'jenkins-agent'
         }
     }
@@ -20,7 +19,7 @@ pipeline{
         }
         stage('Deploy'){
             steps{
-                echo "deployment"
+                echo "deployment of application"
             }
         }
     }
