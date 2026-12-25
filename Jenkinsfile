@@ -3,17 +3,17 @@ pipeline{
     stages{
         stage('Build'){
             steps{
-                echo 'hello-world universe build'
+                echo "building"
             }
         }
         stage('Test'){
             steps{
-                echo 'testing'
+                echo "testing"
             }
         }
         stage('Deploy'){
             steps{
-                echo 'deployment'
+                echo "deployment"
             }
         }
     }
