@@ -8,7 +8,10 @@ pipeline{
         }
         stage('Test'){
             steps{
+                script{
+
                 echo "testing"
+                }
             }
         }
         stage('Deploy'){
